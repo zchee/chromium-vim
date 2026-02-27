@@ -36,7 +36,7 @@
     "highlight.js": "^11.11.1",
     "markdown-it": "^14.1.0",
     "pegjs": "^0.10.0",
-    "rollup": "^4.44.2",
+    "rollup": "^4.59.0",
     "rollup-plugin-chrome-extension": "^3.6.14",
     "rollup-plugin-copy": "^3.5.0",
     "rollup-plugin-delete": "^3.0.1",
